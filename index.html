@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Expense Tracker</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135706.png">
+        <h2>Expense Tracker</h2>
+    </div>
+
+    <div class="balance-card">
+        <h4>Your Balance</h4>
+        <h1 id="balance">₹0</h1>
+    </div>
+
+    <div class="summary">
+        <div class="income-box">
+            <p>Income</p>
+            <h3 id="income">₹0</h3>
+        </div>
+        <div class="expense-box">
+            <p>Expense</p>
+            <h3 id="expense">₹0</h3>
+        </div>
+    </div>
+
+    <form id="form">
+        <input type="text" id="text" placeholder="Description" required>
+
+        <input type="number" id="amount" placeholder="Amount" required>
+
+        <select id="type">
+            <option value="income">Income</option>
+            <option value="expense">Expense</option>
+        </select>
+
+        <select id="category">
+            <option>Food</option>
+            <option>Travel</option>
+            <option>Shopping</option>
+            <option>Fees</option>
+            <option>Entertainment</option>
+            <option>Other</option>
+        </select>
+
+        <button type="submit">Add Transaction</button>
+    </form>
+
+    <ul id="list"></ul>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
